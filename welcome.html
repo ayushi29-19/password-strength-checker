@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Welcome</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <div class="background-animation"></div>
+
+    <div class="container">
+
+        <h1>🎉 Welcome {{ username }}</h1>
+
+        <p class="subtitle">
+            🧑‍💻 Cyber Security Dashboard
+        </p>
+
+        <div class="welcome-box">
+
+            <p>
+                🔒 Passwords are the first line of defense against cyber attacks.
+            </p>
+
+            <p>
+                🛡️ Analyze your password strength and improve account security.
+            </p>
+
+            <p>
+                ⚡ Get instant feedback and security recommendations.
+            </p>
+
+        </div>
+
+        <a href="/analyzer">
+            <button>
+                🚀 Start Analyzer
+            </button>
+        </a>
+
+        <div class="footer-text">
+            🔍 Analyze • 🛡️ Protect • 🔐 Secure
+        </div>
+
+    </div>
+
+</body>
+
+</html>
